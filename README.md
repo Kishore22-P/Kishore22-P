@@ -28,7 +28,7 @@
 class Developer:
 
     def __init__(self):
-        self.name = "Kishore P K"
+        self.name = "Kishore P "
         self.education = "B.Tech Information Technology"
         self.role = "Aspiring Full Stack Developer"
         self.languages = ["Python", "Java", "JavaScript"]
