@@ -196,7 +196,7 @@ Always exploring and building new ideas.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/Kishore22-P/Kishore22-P/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 
 </div>
 
